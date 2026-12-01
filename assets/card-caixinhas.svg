@@ -6,10 +6,10 @@
 <rect x="260" y="0" width="140" height="150" fill="url(#d)" class="brilho"/>
 <rect x="4" y="4" width="392" height="142" rx="11" fill="none" stroke="#E9EF4A" stroke-width="1.2" opacity=".55"/>
 <rect width="400" height="150" rx="14" fill="none" stroke="#2D3243" stroke-width="2"/>
-<text x="26" y="52" class="t" fill="#E9EF4A" style="fill:#E9EF4A" opacity=".7">Caixinhas Orologia</text>
-<text x="24" y="50" class="t">Caixinhas Orologia</text>
-<text x="24" y="82" class="d">Finanças pessoais offline com</text>
-<text x="24" y="102" class="d">calculadoras CLT.</text>
+<text x="26" y="52" class="t" fill="#E9EF4A" style="fill:#E9EF4A" opacity=".7">Orolon Caixinhas</text>
+<text x="24" y="50" class="t">Orolon Caixinhas</text>
+<text x="24" y="82" class="d">Finanças pessoais offline: o mês</text>
+<text x="24" y="102" class="d">dividido em caixinhas com limite.</text>
 <rect x="24" y="116" width="52" height="22" rx="11" fill="#E9EF4A"/>
 <text x="34" y="131" class="l">HTML</text>
 </svg>

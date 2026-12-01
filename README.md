@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/KiraraHoshi/compasso-player"><img src="assets/card-orolon.svg" width="49%" alt="Orolon Player"></a>
-  <a href="https://github.com/KiraraHoshi/caixinhas-orologias"><img src="assets/card-caixinhas.svg" width="49%" alt="Caixinhas Orologia"></a>
+  <a href="https://github.com/KiraraHoshi/caixinhas-orologias"><img src="assets/card-caixinhas.svg" width="49%" alt="Orolon Caixinhas"></a>
 </p>
 
 <p align="center">
