@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150">
+<defs><pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.2" fill="#E9EF4A"/></pattern>
+<style>.t{font:700 22px Georgia,serif;fill:#FAFBFE}.d{font:400 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#C3C8B4}.l{font:600 12px ui-monospace,Consolas,monospace;fill:#0F1220}
+.brilho{animation:b 4s ease-in-out infinite}@keyframes b{0%,100%{opacity:.06}50%{opacity:.2}}</style></defs>
+<rect width="400" height="150" rx="14" fill="#161A2B"/>
+<rect x="260" y="0" width="140" height="150" fill="url(#d)" class="brilho"/>
+<rect x="4" y="4" width="392" height="142" rx="11" fill="none" stroke="#E9EF4A" stroke-width="1.2" opacity=".55"/>
+<rect width="400" height="150" rx="14" fill="none" stroke="#2D3243" stroke-width="2"/>
+<text x="26" y="52" class="t" fill="#E9EF4A" style="fill:#E9EF4A" opacity=".7">Orolon Player</text>
+<text x="24" y="50" class="t">Orolon Player</text>
+<text x="24" y="82" class="d">Player de música offline com</text>
+<text x="24" y="102" class="d">temas que reagem à música.</text>
+<rect x="24" y="116" width="100" height="22" rx="11" fill="#E9EF4A"/>
+<text x="34" y="131" class="l">JavaScript</text>
+</svg>
